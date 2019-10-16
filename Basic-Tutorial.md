@@ -1,0 +1,28 @@
+### Requirements
+
+- Node.js >= 7.6.0: You can download Node.js [here](https://nodejs.org/en/).
+
+### Instalation
+- via [npm](https://www.npmjs.com/package/scrapedin): `npm i scrapedin`
+
+### Usage:
+
+1. Require scrapedin in your code:
+```javascript
+const scrapedin = require('./src/scrapedin')
+```
+
+2. Create an `options` object with `scrapedin` parameters:
+```javascript
+const options = {
+  email: 'your.linkedin@email.com',
+  password: 'your.linkedin.password'
+}
+```
+
+3. Call `scrapedin` function, and use the returned `profileScraper` function to scrap a LinkedIn profile:
+
+ ```javascript
+ const profileScraper = await scrapedin(options)
+ const profile = await profileScraper('https://www.linkedin.com/in/some-profile/')
+ ```
