@@ -1,8 +1,8 @@
 - Index:
-  - [`options` Object](#options-object)
-  - [`scrapedin` Function](#scrapedin-function)
-  - [`profileScraper` Function](#profile-scraper-function)
-  - [`profile` Object](#profile-object)
+  - [`options` Object](#--options-object)
+  - [`scrapedin` Function](#--scrapedinoptions-function)
+  - [`profileScraper` Function](#--profilescraperurl-waittimems--500-function)
+  - [`profile` Object](#--profile-object)
 
 ## - `options` Object:
 `options` object is the parameter for the `scrapedin` function, which contains the following properties:
