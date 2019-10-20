@@ -28,3 +28,11 @@ See all options [here](https://github.com/linkedtales/scrapedin/wiki/Documentati
  const profileScraper = await scrapedin(options)
  const profile = await profileScraper('https://www.linkedin.com/in/some-profile/')
  ```
+
+Same code above using `Promise` instead `async`/`await`:
+
+```javascript
+scrapedin(options)
+.then((profileScraper) => profileScraper('https://www.linkedin.com/in/some-profile/'))
+.then((profile) => console.log(profile))
+```
