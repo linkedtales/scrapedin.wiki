@@ -9,7 +9,7 @@
 
 1. Require scrapedin in your code:
 ```javascript
-const scrapedin = require('./src/scrapedin')
+const scrapedin = require('scrapedin')
 ```
 
 2. Create an `options` object with `scrapedin` parameters:
