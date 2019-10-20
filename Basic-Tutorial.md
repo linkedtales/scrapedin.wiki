@@ -20,7 +20,7 @@ const options = {
 }
 ```
 
-See all options [here](https://github.com/linkedtales/scrapedin/wiki/Documentation#--options-object)
+See all options [here](https://github.com/linkedtales/scrapedin/wiki/Documentation#--options-object), you can also [login via cookies](https://github.com/linkedtales/scrapedin/wiki/Using-Cookies-To-Login).
 
 3. Call `scrapedin` function, and use the returned `profileScraper` function to scrap a LinkedIn profile:
 
