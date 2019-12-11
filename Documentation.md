@@ -47,6 +47,14 @@ const options = {
 |isHeadless|boolean|displays browser scrapping actions (default: `false`)|
 |puppeteerArgs|Array[String]|puppeteer [launch options Object](https://github.com/GoogleChrome/puppeteer/blob/master/docs/api.md#puppeteerlaunchoptions). It's very useful, you can also pass [Chromium parameters](https://peter.sh/experiments/chromium-command-line-switches/) at its `args` property. (default: `{ args: ['--no-sandbox']}`)|
 
+- Collect contact info (optional)
+
+|name|type|description|
+|---|---|---|
+|hasToGetContactInfo|boolean|collect profile contact information (default: `false`)|
+
+Example: `scrapedin({ hasToGetContactInfo: true })`
+
 ## - `scrapedin(options)` Function
 
 Receive [`options`](#options-object) as parameter and returns a Promise of [`profileScraper`](#profile-scraper-function)
